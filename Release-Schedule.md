@@ -1,6 +1,6 @@
-# Monthly Revisions
+# Release Schedule
 
-_Understand & Learn Our Revision System_
+_How our Release Schedule Works_
 
 ## Introduction
 
