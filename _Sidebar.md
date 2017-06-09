@@ -13,4 +13,4 @@ Here you'll find all the links to all the relevant documentation pages.
 
 ***
 
-**© Copyright SnowShock35, 2016-2017. All rights reserved.**
+**Copyright (c) 2016-2017 SnowShock35 - All rights reserved**
