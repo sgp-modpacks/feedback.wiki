@@ -6,4 +6,4 @@ If you're having difficulty finding what you need then please report an issue st
 
 ***
 
-**© Copyright SnowShock35, 2016-2017. All rights reserved.**
+**Copyright (c) 2016-2017 SnowShock35 - All rights reserved**
